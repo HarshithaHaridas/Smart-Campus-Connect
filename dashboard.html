@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Dashboard JS -->
+    <script defer src="dashboard.js"></script>
+</head>
+
+
+<body>
+<header>
+    <h1>Student Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<section class="dashboard">
+    <div class="card" onclick="loadData('attendance')">📅 Attendance</div>
+    <div class="card" onclick="loadData('grades')">📊 Grades</div>
+    <div class="card" onclick="loadData('notices')">📢 Notices</div>
+</section>
+
+<section class="analytics">
+    <h2>Attendance Analytics</h2>
+    <canvas id="attendanceChart" width="400"></canvas>
+</section>
+
+
+<section class="output">
+    <h2 id="outputTitle">Select a Module</h2>
+    <p id="outputContent"></p>
+</section>
+
+</body>
+</html>
+

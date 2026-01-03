@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Campus Connect</title>
+
+    <!-- Linking CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Linking JavaScript -->
+    <script defer src="script.js"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+</nav>
+
+
+<header>
+    <h1>Smart Campus Connect</h1>
+    <button id="themeBtn">🌙 Toggle Theme</button>
+</header>
+
+<section id="home" class="hero">
+    <h2>One Platform for Every Student Need</h2>
+    <button onclick="goToDashboard()">Enter Dashboard</button>
+</section>
+
+
+<section class="hero">
+    <h2>Connecting Students. Empowering Education.</h2>
+    <button onclick="showAlert()">Explore Now</button>
+</section>
+
+<section class="features">
+    <div class="card">📚 Digital Library</div>
+    <div class="card">🧑‍🎓 Student Portal</div>
+    <div class="card">📊 Campus Analytics</div>
+</section>
+
+<section class="stats">
+    <div class="stat">
+        <h2 id="students">0</h2>
+        <p>Students Enrolled</p>
+    </div>
+    <div class="stat">
+        <h2 id="courses">0</h2>
+        <p>Courses Offered</p>
+    </div>
+    <div class="stat">
+        <h2 id="placements">0%</h2>
+        <p>Placement Rate</p>
+    </div>
+</section>
+
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <button type="submit">Submit</button>
+    </form>
+    <p id="msg"></p>
+</section>
+
+<section class="login">
+    <h2>Student Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+</section>
+
+
+<footer>
+    <p>© 2026 Smart Campus Connect</p>
+</footer>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()">×</span>
+        <h2>Announcement</h2>
+        <p>🚀 New internships added to the portal!</p>
+    </div>
+</div>
+
+
+
+</body>
+</html>
